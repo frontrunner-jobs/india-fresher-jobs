@@ -2,7 +2,7 @@
 
 Open entry-level jobs and internships in India, posted in the last 14 days, from company career sites and job boards. **300 roles** right now.
 
-Last updated: 2026-12-17 10:27:42 UTC
+Last updated: 2026-12-17 10:29:18 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply.
 
