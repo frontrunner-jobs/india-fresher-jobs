@@ -2,12 +2,24 @@
 
 Open entry-level jobs and internships in India, posted in the last 14 days, from company career sites and job boards. **300 roles** right now.
 
-Last updated: 2026-12-19 05:18:59 UTC
+Last updated: 2026-12-19 12:17:28 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply.
 
 | Company | Role | Place | Posted | Link |
 | --- | --- | --- | --- | --- |
+| Wells Fargo | Securities Operations Associate | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/wells-fargo-securities-operations-associate-1uho8?utm_source=github&utm_medium=api) |
+| Wellsfargo | Securities Operations Associate-Accounts Payable | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/wellsfargo-securities-operations-associate-accounts-payable-1syty?utm_source=github&utm_medium=api) |
+| Cars24 | (Immediate Joiner) // Telesales Executive // Gurgaon | Gurgaon/Gurugram, India · Gurgaon, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/cars24-urgent-hiring-immediate-joiner-telesales-executive-gurgaon-1uhme?utm_source=github&utm_medium=api) |
+| Veer Traders | Technician | New Delhi, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/veer-traders-technician-1uhmo?utm_source=github&utm_medium=api) |
+| M G Job Network | Sales Coordinator | Navi Mumbai, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/m-g-job-network-sales-coordinator-1uhks?utm_source=github&utm_medium=api) |
+| SyManSys Technologies India Pvt. Ltd. | Technical Recruiter | New Delhi, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/symansys-technologies-india-pvt-ltd-technical-recruiter-1ug0b?utm_source=github&utm_medium=api) |
+| Axis Bank | RB-LS: Business Development Associate | India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/axis-bank-rb-ls-business-development-associate-zvab?utm_source=github&utm_medium=api) |
+| Wellsfargo | Wells Fargo Investment Banking Analyst (Securities Research Associate) | Hyderabad, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/wellsfargo-wells-fargo-investment-banking-analyst-securities-research-associate-1syu1?utm_source=github&utm_medium=api) |
+| Iaceiz | Customer Relationship Executive | Uttar Pradesh, India · Moga, India · Jorhat, India · Ajmer, India · Jaisalmer, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/iaceiz-customer-relationship-executive-1osuk?utm_source=github&utm_medium=api) |
+| Iaceiz | CCE | Mumbai, India · Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/iaceiz-cce-1osv3?utm_source=github&utm_medium=api) |
+| MSD | Associate Specialist - AI Engineer, Agentic Products-FDE | Hyderabad, India · TS, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/msd-associate-specialist-ai-engineer-agentic-products-fde-1tcc4?utm_source=github&utm_medium=api) |
+| Danaher | MES Junior Developer | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/danaher-mes-junior-developer-1t2ls?utm_source=github&utm_medium=api) |
 | Bugsmirror | Mobile Application Developer intern | Indore, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/bugsmirror-mobile-application-developer-intern-1udwo?utm_source=github&utm_medium=api) |
 | PayPal | Data Scientist | Chicago, United States · Bengaluru, India · Chennai, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/paypal-data-scientist-1cjk9?utm_source=github&utm_medium=api) |
 | NICE | Professional Services Engineer | Pune, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/nice-professional-services-engineer-1ap9d?utm_source=github&utm_medium=api) |
@@ -28,6 +40,9 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | PhonePe | Product Design Intern | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/phonepe-product-design-intern-1sx63?utm_source=github&utm_medium=api) |
 | IBM | Process Analyst Human Resource Operations - EDM | Hyderabad, India · Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/ibm-process-analyst-human-resource-operations-edm-18wvv?utm_source=github&utm_medium=api) |
 | IBM | Associate System Engineer | Mumbai, India · Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/ibm-associate-system-engineer-1psvi?utm_source=github&utm_medium=api) |
+| GV Systems Technologies | Finance and Accounting Assistant (Intern) | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/gv-systems-technologies-finance-and-accounting-assistant-intern-1uhjb?utm_source=github&utm_medium=api) |
+| WI Thinkers | International Sales Coordinator | Gurugram, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/wi-thinkers-international-sales-coordinator-1uhfz?utm_source=github&utm_medium=api) |
+| Rtx India Private Limited | SAP BTP Integration Suite Intern | Yelahanka, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/rtx-india-private-limited-sap-btp-integration-suite-intern-1ugod?utm_source=github&utm_medium=api) |
 | GlobalLogic | ServiceNow Intern | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/globallogic-servicenow-intern-1u9c2?utm_source=github&utm_medium=api) |
 | GlobalLogic | Intern - US Offboarding | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/globallogic-intern-us-offboarding-1u9c1?utm_source=github&utm_medium=api) |
 | GlobalLogic | SAP BTP Integration Suite Intern | Bengaluru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/globallogic-sap-btp-integration-suite-intern-1u8kf?utm_source=github&utm_medium=api) |
@@ -36,7 +51,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Deloitte India (USI) | Firm Consultant, Cyber Engineering-AI Model Security Admin | India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/deloitte-india-usi-firm-consultant-cyber-engineering-ai-model-security-admin-1u8iv?utm_source=github&utm_medium=api) |
 | DRW Projects | Insulation Engineer | Mundra, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/drw-projects-insulation-engineer-1u3ze?utm_source=github&utm_medium=api) |
 | OPENMIND TECHNOLOGIES | Human Resource Business Partner | Mysuru, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/openmind-technologies-human-resource-business-partner-1u3z1?utm_source=github&utm_medium=api) |
-| MSD | Associate Specialist - AI Engineer, Agentic Products-FDE | Hyderabad, India · TS, India | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/msd-associate-specialist-ai-engineer-agentic-products-fde-1tcc4?utm_source=github&utm_medium=api) |
 | Metyis | Associate Data Scientist | Bengaluru, India · Gurugram, India · Madrid, Spain | 2026-12-19 | [View and apply](https://jobsfrontrunner.com/jobs/metyis-associate-data-scientist-1bnep?utm_source=github&utm_medium=api) |
 | SAI Group | Computer Vision AI Engineer | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sai-group-computer-vision-ai-engineer-1ubuh?utm_source=github&utm_medium=api) |
 | IN021 OLIVER WYMAN CONSULTING INDIA PRIVATE LIMITED | Oliver Wyman - Research Associate - Energy and Natural Resources | Gurugram, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/in021-oliver-wyman-consulting-india-oliver-wyman-research-associate-energy-and-natural-resources-gurugram-1ubcw?utm_source=github&utm_medium=api) |
@@ -44,8 +58,10 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Akamai Technologies | Associate IT Support Specialist | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/akamai-technologies-associate-it-support-specialist-1t30n?utm_source=github&utm_medium=api) |
 | Boeing | Associate -Talent Acquisition Advisor | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/boeing-associate-talent-acquisition-advisor-1syra?utm_source=github&utm_medium=api) |
 | Victoria Metrics Inc | Technical Expert Engineer | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/victoria-metrics-inc-technical-expert-engineer-apac-remote-1ucb2?utm_source=github&utm_medium=api) |
+| Vertex | Tax Processing Associate | Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/vertex-tax-processing-associate-india-1q6hr?utm_source=github&utm_medium=api) |
 | Cadence | Firmware Design Engineer II | Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/cadence-firmware-design-engineer-ii-1ucb7?utm_source=github&utm_medium=api) |
 | NIIT | ASSOCIATE SOFTWARE ENGINEER | Gurugram, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/niit-associate-software-engineer-1h22d?utm_source=github&utm_medium=api) |
+| Bayer | Data Migration Object Coordinator Business Partner | Bangalore, India · São Paulo, Brazil · Barcelona, Spain · Dalian, China · Costa Rica · Gdansk, Poland | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/bayer-data-migration-object-coordinator-business-partner-13b7p?utm_source=github&utm_medium=api) |
 | Stryker | Quality Engineer | Gurgaon, India · Salt Lake City, United States · Belfast, United Kingdom | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/stryker-quality-engineer-1auis?utm_source=github&utm_medium=api) |
 | Hiver | Finance Operations Associate | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/hiver-finance-operations-associate-1ubx8?utm_source=github&utm_medium=api) |
 | Eurofins | Associate Information Security Analyst | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/eurofins-associate-information-security-analyst-1qxvr?utm_source=github&utm_medium=api) |
@@ -67,8 +83,12 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Kiksy.ai | AI Applications Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/kiksy-ai-ai-applications-engineer-1ucc5?utm_source=github&utm_medium=api) |
 | Aetos Design & Engineering Pvt Ltd | AI/ML Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/aetos-design-engineering-pvt-ltd-ai-ml-engineer-1ucc4?utm_source=github&utm_medium=api) |
 | Kaspersky Lab | Marketing Intern | New Delhi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/kaspersky-lab-marketing-intern-1tzbo?utm_source=github&utm_medium=api) |
+| ArrowCore Group | IT Recruiter (Night Shift) | Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/arrowcore-group-it-recruiter-night-shift-1ug0h?utm_source=github&utm_medium=api) |
 | NTTD Info Pro Ser Pte Ltd | ROLE_BPINS_13_PRFS | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/nttd-info-pro-ser-pte-ltd-role-bpins-13-prfs-1u6sk?utm_source=github&utm_medium=api) |
+| Futran Solutions | Global IT Technical Recruiter | Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/futran-solutions-global-it-technical-recruiter-1ug0j?utm_source=github&utm_medium=api) |
 | Flight Centre | Junior Software Engineer - Fullstack | Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/flight-centre-junior-software-engineer-fullstack-1u7t7?utm_source=github&utm_medium=api) |
+| Rose International | Engineering IT Recruiter | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/rose-international-engineering-it-recruiter-1ug0k?utm_source=github&utm_medium=api) |
+| Sahyadri Data & AI Guild | Marathi & Hindi Multi-Turn Dialogue Annotation Associate | Remote (Global / India) | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sahyadri-data-ai-guild-marathi-hindi-multi-turn-dialogue-annotation-associate-1u1b3?utm_source=github&utm_medium=api) |
 | Prakriti GenAI Systems | Junior Generative AI & RAG Pipeline Developer (Python) | Remote (Global / India) | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/prakriti-genai-systems-junior-generative-ai-rag-pipeline-developer-python-1u1ao?utm_source=github&utm_medium=api) |
 | FlowForge India Automations | n8n & Make No-Code AI Workflow Automation Specialist | Remote (Global / India) | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/flowforge-india-automations-n8n-make-no-code-ai-workflow-automation-specialist-1u1an?utm_source=github&utm_medium=api) |
 | Sutradhar AI Platforms | Junior LLM Prompt Ops & Structured JSON Integration Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sutradhar-ai-platforms-junior-llm-prompt-ops-structured-json-integration-engineer-1u1am?utm_source=github&utm_medium=api) |
@@ -112,6 +132,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Clifyx Technology | Data Analyst with MDM | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/clifyx-technology-data-analyst-with-mdm-1uals?utm_source=github&utm_medium=api) |
 | Clifyx Technology | BI Analyst | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/clifyx-technology-bi-analyst-1ualv?utm_source=github&utm_medium=api) |
 | Clifyx Technology | Bi developer | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/clifyx-technology-bi-developer-1ualu?utm_source=github&utm_medium=api) |
+| Paytm | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/paytm-intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-1ro85?utm_source=github&utm_medium=api) |
 | EARLYJOBS INDUSTRIAL PARTNERS | ITI Electrician Vacancy | Durgapur Industrial Area, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/earlyjobs-industrial-partners-iti-electrician-vacancy-durgapur-industrial-area-kolkata-1trs4?utm_source=github&utm_medium=api) |
 | Genpact | Intern | Kolkata, India · Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/genpact-intern-1lg5x?utm_source=github&utm_medium=api) |
 | Cushman & Wakefield | EIC Intern - Marketing | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/cushman-wakefield-eic-intern-marketing-1tr35?utm_source=github&utm_medium=api) |
@@ -122,7 +143,9 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Freyr Energy | Marketing Intern | Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/freyr-energy-marketing-intern-1twmt?utm_source=github&utm_medium=api) |
 | EARLYJOBS HEALTHCARE PARTNERS | Dialysis Technician Jobs in Janakpuri, Delhi NCR | Delhi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/earlyjobs-healthcare-partners-dialysis-technician-jobs-in-janakpuri-delhi-ncr-1trs8?utm_source=github&utm_medium=api) |
 | Genpact | P&C Underwriting Associate | Gurugram, India · Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/genpact-p-c-underwriting-associate-1n1gm?utm_source=github&utm_medium=api) |
+| IBM | Selection Specialist | Hyderabad, India · Pune Division, India · Pune, India · Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/ibm-selection-specialist-15ejt?utm_source=github&utm_medium=api) |
 | EXL | Back Office Executive (Insurance L&A) | Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/exl-back-office-executive-insurance-l-a-1trbo?utm_source=github&utm_medium=api) |
+| Snowflake | Sales Development Representative (Outbound) | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/snowflake-sales-development-representative-outbound-1jbje?utm_source=github&utm_medium=api) |
 | Vecmocon | Program Management Intern | Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/vecmocon-program-management-intern-1uc88?utm_source=github&utm_medium=api) |
 | Stryker | Segmentation Specialist | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/stryker-segmentation-specialist-1tw06?utm_source=github&utm_medium=api) |
 | Moody's | Analytics & Modeling Analyst | New York City, United States · Noida, India · Greater Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/moody-s-analytics-modeling-analyst-1dywn?utm_source=github&utm_medium=api) |
@@ -177,7 +200,9 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | SG Analytics | Data Analyst | Chennai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sg-analytics-data-analyst-1twxt?utm_source=github&utm_medium=api) |
 | Genpact | Associate F&A | Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/genpact-associate-f-a-1trbx?utm_source=github&utm_medium=api) |
 | EARLYJOBS TECH PARTNERS | Frontend Developer Vacancy - Balewadi, Pune | Pune, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/earlyjobs-tech-partners-frontend-developer-vacancy-balewadi-pune-1trtc?utm_source=github&utm_medium=api) |
+| Boeing | Associate Software Engineer - Data Analytics | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/boeing-associate-software-engineer-data-analytics-1syr9?utm_source=github&utm_medium=api) |
 | Judge India Solutions | Technical Recruiter | Noida, India · Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/judge-india-solutions-technical-recruiter-13tdp?utm_source=github&utm_medium=api) |
+| Hcltech | Platform Engineer II | UP, India · Singapore · Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/hcltech-platform-engineer-ii-1k0qp?utm_source=github&utm_medium=api) |
 | Genpact | Associate, Finance and Accounting | Hyderabad, India · Noida, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/genpact-associate-finance-and-accounting-1d4nr?utm_source=github&utm_medium=api) |
 | AppsForBharat | SDET / QA Engineer (Automation) | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/appsforbharat-sdet-qa-engineer-automation-1u5ny?utm_source=github&utm_medium=api) |
 | Genpact | Associate, HRO Payroll & Benefits | Hyderabad, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/genpact-associate-hro-payroll-benefits-1tln0?utm_source=github&utm_medium=api) |
@@ -210,7 +235,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | PwC Acceleration Center India | Full-stack AI Developer - Associate | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/pwc-acceleration-center-india-full-stack-ai-developer-associate-1tg4x?utm_source=github&utm_medium=api) |
 | Sophos | Threat Analyst 1 | India · Europe, Romania | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/sophos-threat-analyst-1-18hzf?utm_source=github&utm_medium=api) |
 | CleverTap | DevOps Engineer | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/clevertap-devops-engineer-1tg50?utm_source=github&utm_medium=api) |
-| Axis Bank | RB-LS: Business Development Associate | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/axis-bank-rb-ls-business-development-associate-zvab?utm_source=github&utm_medium=api) |
 | 0020 PayPal, Inc. | Software Engineer, Fullstack | Chennai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/0020-paypal-inc-software-engineer-fullstack-1u7ui?utm_source=github&utm_medium=api) |
 | Pluang | Software Engineer (SDE 1 - Security Operations) | Gurugram, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/pluang-software-engineer-sde-1-security-operations-1tg52?utm_source=github&utm_medium=api) |
 | Pluang | Software Engineer (SDE-1 Application Security) | Gurugram, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/pluang-software-engineer-sde-1-application-security-1tg53?utm_source=github&utm_medium=api) |
@@ -224,31 +248,9 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Conduent | Accounting Services Associate IV | Bengaluru, India · Kochi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/conduent-accounting-services-associate-iv-1h4ys?utm_source=github&utm_medium=api) |
 | NVIDIA | HPC Operations Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/nvidia-hpc-operations-engineer-1tg5p?utm_source=github&utm_medium=api) |
 | AppsForBharat | Frontend Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/appsforbharat-frontend-engineer-1tg5o?utm_source=github&utm_medium=api) |
-| Mphasis | Infrastructure Engineer | Chennai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/mphasis-infrastructure-engineer-1tg5n?utm_source=github&utm_medium=api) |
-| Duck Creek Technologies | Software Solutions Engineer I | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/duck-creek-technologies-software-solutions-engineer-i-1tg5k?utm_source=github&utm_medium=api) |
-| PwC India | Software Innovation Associate | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/pwc-india-software-innovation-associate-1tg5j?utm_source=github&utm_medium=api) |
-| Zebra Technologies | Software Engineer I | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/zebra-technologies-software-engineer-i-1tg5f?utm_source=github&utm_medium=api) |
-| IDFC FIRST Bank | Data Engineer | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/idfc-first-bank-data-engineer-1tg5e?utm_source=github&utm_medium=api) |
-| Hewlett Packard Enterprise | System Software Engineer | Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/hewlett-packard-enterprise-system-software-engineer-1pto4?utm_source=github&utm_medium=api) |
-| Gruve | SOC Analyst l | Pune, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/gruve-soc-analyst-l-1b43x?utm_source=github&utm_medium=api) |
-| Conduent | Accounting Services Associate III | Bengaluru, India · Kochi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/conduent-accounting-services-associate-iii-1adg3?utm_source=github&utm_medium=api) |
-| Conduent | Accounting Services Associate II | Bengaluru, India · Kochi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/conduent-accounting-services-associate-ii-1adg4?utm_source=github&utm_medium=api) |
-| MediNex Workforce | Data Analytics Intern | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/medinex-workforce-data-analytics-intern-1thzf?utm_source=github&utm_medium=api) |
-| NTT DATA Services | Databricks Data Engineer | Pune, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/ntt-data-services-databricks-data-engineer-1thzi?utm_source=github&utm_medium=api) |
-| Deloitte | Statutory Audit Associate | Delhi, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/deloitte-statutory-audit-associate-1tln9?utm_source=github&utm_medium=api) |
-| Microsoft Corporation | Logistics Technician | Chennai, India · Telangana, Hyderabad, India · Hyderabad, India · Middenmeer, Netherlands · Noord-Holland, Netherlands · Canberra, Australia | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/microsoft-corporation-logistics-technician-1335v?utm_source=github&utm_medium=api) |
-| Seagate Technology | Application Development Intern | Pune, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/seagate-technology-application-development-intern-1tg5r?utm_source=github&utm_medium=api) |
-| Google | Cloud Web Application Engineer | Hyderabad, India · Gurugram, India · Bengaluru, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/google-cloud-web-application-engineer-1qz3a?utm_source=github&utm_medium=api) |
-| Jobgether | Accounts Receivable (AR) Executive | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-accounts-receivable-ar-executive-1ud9y?utm_source=github&utm_medium=api) |
-| Talentmate | Operations Executive | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-operations-executive-1ucz6?utm_source=github&utm_medium=api) |
-| Talentmate | Project Coordinator | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-project-coordinator-1ucz4?utm_source=github&utm_medium=api) |
-| Talentmate | Sales Apprentice | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-sales-apprentice-1ucz0?utm_source=github&utm_medium=api) |
-| Talentmate | First-Line Technical Support Specialist | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-first-line-technical-support-specialist-1ucyz?utm_source=github&utm_medium=api) |
-| Talentmate | School Activities Coordinator | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-school-activities-coordinator-1ucyr?utm_source=github&utm_medium=api) |
-| Talentmate | CCP | Gurgaon, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-ccp-1ucyp?utm_source=github&utm_medium=api) |
-| General Mills | Change Analyst | Powai, India · Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/general-mills-change-analyst-1ubc1?utm_source=github&utm_medium=api) |
-| TD SYNNEX | Partner Success Specialist | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/td-synnex-partner-success-specialist-1ubbz?utm_source=github&utm_medium=api) |
 | Techmatic Systems India Pvt Ltd | Graphic Designer | Hyderabad, Telangana, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/techmatic-systems-india-pvt-ltd-graphic-designer-1ts81?utm_source=github&utm_medium=api) |
+| MediNex Workforce | Data Analytics Intern | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/medinex-workforce-data-analytics-intern-1thzf?utm_source=github&utm_medium=api) |
+| Microsoft Corporation | Logistics Technician | Chennai, India · Telangana, Hyderabad, India · Hyderabad, India · Middenmeer, Netherlands · Noord-Holland, Netherlands · Canberra, Australia | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/microsoft-corporation-logistics-technician-1335v?utm_source=github&utm_medium=api) |
 | CLSA | CITIC Securities International Internship Programme | Mumbai, India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/clsa-citic-securities-international-internship-programme-2027-1ubbv?utm_source=github&utm_medium=api) |
 | RTX | SAP ABAP Development Intern | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/rtx-sap-abap-development-intern-1u82g?utm_source=github&utm_medium=api) |
 | RTX | SAP BTP Integration Suite Intern | India | 2026-12-18 | [View and apply](https://jobsfrontrunner.com/jobs/rtx-sap-btp-integration-suite-intern-1u82e?utm_source=github&utm_medium=api) |
@@ -269,6 +271,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Target | Apprentice - Technology | Bengaluru, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/target-apprentice-technology-1kgph?utm_source=github&utm_medium=api) |
 | PATH | Data Analytics & AI Intern (Monitoring & Evaluation) | Delhi, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/path-data-analytics-ai-intern-monitoring-evaluation-1rmr8?utm_source=github&utm_medium=api) |
 | Orphic Solution | SEO Intern | Bhopal, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/orphic-solution-seo-intern-1uac4?utm_source=github&utm_medium=api) |
+| MTAB Technology Center P Ltd | Data Analyst Intern | tamilnadu, India · Injambakkam, India · Chennai, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/mtab-technology-center-p-ltd-data-analyst-intern-1nzed?utm_source=github&utm_medium=api) |
 | Viral Fission | Data Intern | Mumbai, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/viral-fission-data-intern-1ta1q?utm_source=github&utm_medium=api) |
 | PhonePe | Product Design | Bengaluru, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/phonepe-product-design-1tdwx?utm_source=github&utm_medium=api) |
 | Confidential client | Wealth Management Analyst | Chennai, India | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/confidential-client-wealth-management-analyst-1smk1?utm_source=github&utm_medium=api) |
@@ -299,15 +302,12 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Confidential client | Equity Research Analyst | Patna, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/confidential-client-equity-research-analyst-1smk9?utm_source=github&utm_medium=api) |
 | MediBuddy | QA Tester | Bengaluru, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/medibuddy-qa-tester-1si11?utm_source=github&utm_medium=api) |
 | High Scale | Software Engineer | Manila, Philippines · Delhi, India · Ukraine · Turkiye | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/high-scale-software-engineer-1rh41?utm_source=github&utm_medium=api) |
-| Paytm | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) | Bengaluru, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/paytm-intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-1ro85?utm_source=github&utm_medium=api) |
 | Amazon | Software Development Engineer Intern | Bengaluru, India · Chennai, India · Hyderabad, India · Delhi, India · Mumbai, India · Pune, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/amazon-amazon-recruitment-software-development-engineer-intern-pan-india-1sceo?utm_source=github&utm_medium=api) |
 | GeeksforGeeks | GATE ECE SME Intern (VLSI Design) | Noida (Uttar Pradesh), India · Noida, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/geeksforgeeks-gate-ece-sme-intern-vlsi-design-1tji5?utm_source=github&utm_medium=api) |
 | GeeksforGeeks | Graphic Designer Intern | Noida (Uttar Pradesh), India · Noida, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/geeksforgeeks-graphic-designer-intern-1tji2?utm_source=github&utm_medium=api) |
 | GeeksforGeeks | Course Consultant Intern | Noida (Uttar Pradesh), India · Noida, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/geeksforgeeks-course-consultant-intern-1tji1?utm_source=github&utm_medium=api) |
 | GeeksforGeeks | Accounts Intern | Noida (Uttar Pradesh), India · Noida, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/geeksforgeeks-accounts-intern-1tjhu?utm_source=github&utm_medium=api) |
 | Confidential client | Financial Compliance Analyst | Rajkot, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/confidential-client-financial-compliance-analyst-1smkd?utm_source=github&utm_medium=api) |
-| Innovaccer | Product Design Intern | Noida, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/innovaccer-product-design-intern-1eaok?utm_source=github&utm_medium=api) |
-| Confidential client | Financial Advisor Intern | Saharanpur, India | 2026-12-16 | [View and apply](https://jobsfrontrunner.com/jobs/confidential-client-financial-advisor-intern-1smkz?utm_source=github&utm_medium=api) |
 
 ---
 
