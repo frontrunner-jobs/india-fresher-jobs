@@ -2,12 +2,13 @@
 
 Open entry-level jobs and internships in India, posted in the last 14 days, from company career sites and job boards. **300 roles** right now.
 
-Last updated: 2026-12-30 19:37:51 UTC
+Last updated: 2026-12-31 06:29:47 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply.
 
 | Company | Role | Place | Posted | Link |
 | --- | --- | --- | --- | --- |
+| Qubist Solutions LLC | Sr. Mechanical CAD Designer (Immediate Joiner only, 1-4 Yrs ) | Pune, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/qubist-solutions-llc-sr-mechanical-cad-designer-immediate-joiner-only-1-4-yrs-23p9f?utm_source=github&utm_medium=api) |
 | Perforce Software | IT Support Engineer | Pune Division, Maharashtra, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/perforce-software-it-support-engineer-23p9q?utm_source=github&utm_medium=api) |
 | EAZYGURUS IT TRAINING | AI/ML Engineer | Hyderabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/eazygurus-it-training-ai-ml-engineer-23pq8?utm_source=github&utm_medium=api) |
 | LH2 AI Labs | Automation Intern | Bengaluru, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/lh2-ai-labs-automation-intern-23qa7?utm_source=github&utm_medium=api) |
@@ -99,7 +100,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | TalentRabbit | Associate Analyst | Bengaluru, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/talentrabbit-associate-analyst-23dkf?utm_source=github&utm_medium=api) |
 | Point72 | software engineer access identity management | India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/point72-software-engineer-access-identity-management-point72-23lp0?utm_source=github&utm_medium=api) |
 | Plum Benefits | Full time • On-Site | Nongpoh, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/plum-benefits-full-time-on-site-23ovi?utm_source=github&utm_medium=api) |
-| Medline Industries | Data Scientist | Pune, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/medline-industries-data-scientist-23ovh?utm_source=github&utm_medium=api) |
 | NTT America, Inc. | Associate Security Platform Engineer | Bangalore, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/ntt-america-inc-associate-security-platform-engineer-23j3y?utm_source=github&utm_medium=api) |
 | Teamware Solutions | Technical Recruiter | Hyderabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/teamware-solutions-technical-recruiter-23d0a?utm_source=github&utm_medium=api) |
 | Slice | Product Analyst | Bengaluru, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/slice-product-analyst-239a9?utm_source=github&utm_medium=api) |
@@ -118,9 +118,11 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Prolifics Corporation | AI Engineer Fresher | Shillong, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/prolifics-corporation-ai-engineer-fresher-237zp?utm_source=github&utm_medium=api) |
 | PlanetSpark | Inside Sales Associate | Bhubaneswar, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/planetspark-inside-sales-associate-in-bhubaneswar-indore-rajkot-232tf?utm_source=github&utm_medium=api) |
 | RoboTechMinds | Business Development Associate | Hyderabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/robotechminds-business-development-associate-in-hyderabad-232tg?utm_source=github&utm_medium=api) |
+| Jones Lang LaSalle Property Consultants (India) Pv t. Ltd. | AV Executive | Hyderabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/jones-lang-lasalle-property-consultants-av-executive-23qlb?utm_source=github&utm_medium=api) |
 | Biotech Vision Care | Assistant Manager - Supply Planning | Ahmedabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/biotech-vision-care-assistant-manager-supply-planning-23qig?utm_source=github&utm_medium=api) |
 | Ehrs Hercolleagues | Analyst /sn Analyst | Bengaluru, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/ehrs-hercolleagues-analyst-sn-analyst-23qia?utm_source=github&utm_medium=api) |
 | Jones Lang LaSalle Property Consultants (India) Pv t. Ltd. | Assistant Manager, Project coordination | Gurugram, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/jones-lang-lasalle-property-consultants-assistant-manager-project-coordination-23qi1?utm_source=github&utm_medium=api) |
+| Aswini | Pharmacy Warehouse Incharge (Male) | Hyderabad, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/aswini-pharmacy-warehouse-incharge-male-23qel?utm_source=github&utm_medium=api) |
 | Indian Institute of Technology Bombay (IITB) | Jr. Mechanic | Mumbai, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/indian-institute-of-technology-bombay-jr-mechanic-23qej?utm_source=github&utm_medium=api) |
 | Talentmate | Hr & Admin Executive | Bengaluru South, India · Bengaluru, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-hr-admin-executive-23q9a?utm_source=github&utm_medium=api) |
 | Talentmate | Human Resources Business Partner | Noida, India | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/talentmate-human-resources-business-partner-23q97?utm_source=github&utm_medium=api) |
@@ -247,8 +249,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | KnowBe4 | Core Support Technician (Located in Kochi, India) | Kochi, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/knowbe4-core-support-technician-located-in-kochi-india-231vz?utm_source=github&utm_medium=api) |
 | CR8 Advertising Pvt. Ltd. | Client Service Executive | Kochi, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/cr8-advertising-pvt-ltd-client-service-executive-232z1?utm_source=github&utm_medium=api) |
 | CHK | Brand Marketing Executive | Mumbai, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/chk-brand-marketing-executive-232z6?utm_source=github&utm_medium=api) |
-| Futran Solutions | Global IT Technical Recruiter (Night Shift) | Hyderabad, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/futran-solutions-global-it-technical-recruiter-night-shift-23d0d?utm_source=github&utm_medium=api) |
-| Arcline Interiors | Interior Designer | Tandur, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/arcline-interiors-interior-designer-22uhz?utm_source=github&utm_medium=api) |
 | biz trade mart- bizindo trade mart private limited | Frontend Developer Intern React.js | Pune, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/biz-trade-mart-bizindo-trade-mart-frontend-developer-intern-react-js-23f8g?utm_source=github&utm_medium=api) |
 | Quantumlink Communications Private Limited | Internship (Digital Marketing, Marketing Operations & Demand Generation) | Mumbai, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/quantumlink-communications-private-internship-digital-marketing-marketing-operations-demand-generation-23jzs?utm_source=github&utm_medium=api) |
 | Beghou | Associate Consultant - Data Warehouse | Hyderabad, India | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/beghou-associate-consultant-data-warehouse-235nf?utm_source=github&utm_medium=api) |
